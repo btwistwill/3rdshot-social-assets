@@ -1,10 +1,5 @@
 name: Decode social videos
 on:
-  push:
-    branches: [main]
-    paths:
-      - "encoded/**"
-      - ".github/workflows/decode-videos.yml"
   workflow_dispatch:
 permissions:
   contents: write
